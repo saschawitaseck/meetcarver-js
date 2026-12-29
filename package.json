@@ -8,8 +8,8 @@
   "engines": {"node": ">=20"},
   "homepage": "https://meetcarver.com/developers",
   "repository": {"type":"git","url":"git+https://github.com/saschawitaseck/meetcarver-js.git"},
-  "files": ["index.js","cli.js","README.md"],
+  "files": ["index.js","cli.js","README.md","LICENSE"],
   "keywords": ["carver", "meetcarver", "sdk", "cli", "booking", "local-business"],
   "scripts": {"test":"node --test test.mjs"},
-  "license": "UNLICENSED"
+  "license": "Apache-2.0"
 }

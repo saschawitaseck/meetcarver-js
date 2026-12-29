@@ -29,3 +29,7 @@ console.log(estimate.fee_cents);
 ```
 
 Use public topics and sample prices only. Keep customer details private. See the [API reference](https://meetcarver.com/docs) and [OpenAPI document](https://meetcarver.com/openapi.json).
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
