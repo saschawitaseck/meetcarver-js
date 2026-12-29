@@ -1,7 +1,7 @@
 {
   "name": "meetcarver",
   "version": "1.0.0",
-  "description": "Read-only JavaScript client and CLI for Carver office software guides and fee estimates.",
+  "description": "Read-only JavaScript client and CLI for Carver public guides and fee estimates.",
   "type": "module",
   "exports": "./index.js",
   "bin": {"meetcarver": "cli.js"},
@@ -9,7 +9,7 @@
   "homepage": "https://meetcarver.com/developers",
   "repository": {"type":"git","url":"git+https://github.com/saschawitaseck/meetcarver-js.git"},
   "files": ["index.js","cli.js","README.md"],
-  "keywords": ["carver", "meetcarver", "sdk", "cli", "booking", "office-software"],
+  "keywords": ["carver", "meetcarver", "sdk", "cli", "booking", "local-business"],
   "scripts": {"test":"node --test test.mjs"},
   "license": "UNLICENSED"
 }
